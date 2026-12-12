@@ -1,4 +1,4 @@
-# ⚖️ Báscula digital de precisión — ESP32-S3 + HX711
+# ⚖️ SmartScale-ESP32 — Báscula digital de precisión con HX711
 
 ![ESP32-S3](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat&logo=espressif&logoColor=white) ![Arduino C++](https://img.shields.io/badge/Arduino%20C++-00979D?style=flat&logo=arduino&logoColor=white)
 
